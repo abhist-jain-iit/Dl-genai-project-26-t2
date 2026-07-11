@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+gensim
+torch
+transformers
+datasets
+accelerate
+peft
+sentence-transformers
+faiss-cpu
+wandb
+jupyter
